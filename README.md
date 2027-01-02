@@ -1,95 +1,75 @@
 # Hi, I'm Vikash Gupta 👋
 
-### Aspiring Java Backend Developer | MCA Student
+### MCA Student | Aspiring Java Backend Developer
 
-I'm an MCA student passionate about Java development, backend engineering, and building practical software applications.
+I'm an MCA student focused on Java backend development. I enjoy strengthening my programming fundamentals and building practical applications while learning backend technologies.
 
-I enjoy learning programming concepts, solving problems, and improving my development skills through hands-on projects.
-
-- 🎓 MCA Student — 1st Semester
-- 💻 Focus: Java Backend Development
-- 🌱 Currently learning: Advanced Java, Spring Boot, REST APIs and SQL
-- 🎯 Goal: Become a professional Java Backend Developer
-- 🤝 Open to learning opportunities and collaboration
+- 🎓 MCA — 1st Semester
+- 💻 Primary language: Java 21
+- 🌱 Currently learning: Spring Boot, REST APIs, SQL and backend development
+- 🎯 Career goal: Become a professional Java Backend Developer
+- 🤝 Open to learning opportunities, internships and collaboration
 
 ---
 
 ## 🛠️ Technical Skills
 
 **Programming**
-- Java
+- Java 21
 - Object-Oriented Programming (OOP)
-- Collections Framework
-- Exception Handling
-- File Handling
+- Java Collections and Exception Handling
 
-**Database**
-- MySQL
-- SQL
+**Backend & Database**
 - JDBC
+- SQL and MySQL
+- Spring Boot and REST APIs *(currently learning)*
+- Hibernate / JPA *(currently learning)*
 
 **Tools**
-- Git
-- GitHub
 - IntelliJ IDEA
-- VS Code
-
-**Currently Learning**
-- Spring Boot
-- REST API Development
-- Hibernate / JPA
-- Data Structures and Algorithms
+- Git and GitHub
+- Maven
+- Postman
 
 ---
 
 ## 🚀 Projects
 
-### 1. Library Management System
-A Java and MySQL-based application for managing books.
-
-- View available and issued books
-- Add new books
-- Issue and return books
-- Database connectivity using JDBC
+### Library Management System
+A Java project focused on managing library records and book availability.
 
 **Technologies:** Java, JDBC, MySQL
 
 [View Repository](https://github.com/VikashGupta456123/Library-Management-System-Java)
 
-### 2. Voting System
-A Java console application that manages candidates and voting results.
+### Bank Management System
+A banking application currently under development, with a focus on core banking operations and backend functionality.
 
-- Candidate registration
-- Vote collection
-- Invalid vote handling
-- Voting result calculation
+**Technologies:** Java, Spring Boot, MySQL *(project in progress)*
 
-**Technologies:** Java, OOP, Collections
+### Java Developer Portfolio
+A personal portfolio project to present my profile, skills and development work.
 
-[View Repository](https://github.com/VikashGupta456123/VotingSystem1)
+**Technologies:** HTML, CSS, JavaScript
 
-### 3. Family Member Management
-A Java application demonstrating file handling and basic record management.
-
-- Save family member information
-- Search records
-- Display saved records
-
-**Technologies:** Java, File Handling
-
-[View Repository](https://github.com/VikashGupta456123/FamilyMember)
+[View Repository](https://github.com/VikashGupta456123/java-developer-portfolio)
 
 ---
 
-## 📚 Current Learning Journey
+## 📚 Currently Learning
 
-I'm continuously improving my skills in:
-
-- Core Java and Advanced Java
-- Spring Boot and REST APIs
+- Advanced Java and problem-solving
+- Spring Boot and REST API development
 - MySQL and database design
+- Hibernate / JPA
 - Data Structures and Algorithms
-- Backend application development
+- Git and collaborative development workflows
+
+---
+
+## 🎯 Career Focus
+
+I'm working toward an entry-level Java Backend Developer role and building practical skills through coursework, consistent practice and hands-on projects.
 
 ---
 
@@ -99,6 +79,4 @@ I'm continuously improving my skills in:
 
 ---
 
-⭐ Thanks for visiting my GitHub profile!
-
-I'm always learning, building, and improving one project at a time.
+⭐ Thanks for visiting my profile!
